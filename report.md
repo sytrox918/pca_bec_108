@@ -283,3 +283,5 @@ Key outcomes:
 - Projection onto PC1 revealed meaningful class separation
 
 This demonstrates how dimensionality reduction can reveal biologically relevant structure in gene expression datasets.
+
+![alt text](image.png)
