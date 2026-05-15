@@ -130,12 +130,8 @@ C = \text{Cov}(X)
 
 Result:
 
-\[
-\begin{bmatrix}
-2.0587 & 1.0972 \\
-1.0972 & 1.8837
-\end{bmatrix}
-\]
+[[2.0587  1.0972]
+ [1.0972  1.8837]]
 
 Interpretation:
 
